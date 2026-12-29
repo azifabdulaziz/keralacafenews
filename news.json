@@ -1,30 +1,479 @@
 {
  "siteName": "Kerala Cafe News",
- "updated": "2026-12-28T19:48:06.141643+00:00",
+ "updated": "2026-12-29T02:46:27.176603+00:00",
  "items": [
   {
-   "title": "മോഹനൻപിള്ള",
-   "link": "https://www.mathrubhumi.com/kollam/obituary/mohanan-pillai-passed-away-poruvazhy-obitc84gjx3f",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2owlhiw1jasprto3b/0/29sast16_death_mohananpillai_poruvazhy.jpg?w=384",
+   "title": "ഒന്നരവർഷം മുൻപ്‌ അനുജത്തി മരിച്ച മുറിയിൽ അതേ ജനാലയിൽ ചേച്ചിയും മരിച്ചനിലയിൽ; അമ്മ മരിച്ചത് 3 വർഷം മുമ്പ്",
+   "link": "https://www.mathrubhumi.com/news/kerala/kottarakkara-sisters-death-same-room-tragedy-azldkqv6",
+   "snippet": "A 24-year-old woman was found dead in the exact same room and window where her younger sister died 1.5 years ago in Kottarakkara. Read more.",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2wr4zk524mo5bpkvs/0/29abhi8_abhirami_qln.webp?f=16:9&w=900&q=0.8",
    "source": "Mathrubhumi",
    "category": "Kerala",
-   "published": "2026-12-28T19:38:28+00:00",
+   "published": "2026-12-29T02:42:20+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.945
+   "hot": 6.976
   },
   {
-   "title": "വി. ശിവദാസൻ",
-   "link": "https://www.mathrubhumi.com/kollam/obituary/sivadasan-v-passed-away-ezhukone-obitrjlabt19",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2owis0137utj29d4p/0/img-20261228-wa0053.jpg?w=384",
+   "title": "സ്വർണപ്പണയത്തിന് വിലയിടിവിന്റെ സമ്മർദം; വായ്പയെടുത്തവർക്ക് തിരിച്ചടി; മാർജിൻ-കോൾ നോട്ടീസിൽ വർധന",
+   "link": "https://www.mathrubhumi.com/news/india/public-sector-banks-gold-loan-margin-call-notice-2026-teh1x76o",
+   "snippet": "Public sector banks doubled gold loan margin call notices in April-September 2026 amid falling gold prices. Read the latest financial report details now!",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2www1j1m97irkd0bg/0/gold.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "India",
+   "published": "2026-12-29T02:41:05+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.969
+  },
+  {
+   "title": "മൂന്നംഗകുടുംബം ജീവനൊടുക്കാൻ ശ്രമിച്ചു; യുവതി മരിച്ചു, ഭർത്താവും മകനും ചികിത്സയിൽ",
+   "link": "https://www.mathrubhumi.com/news/kerala/three-member-family-attempt-to-end-life-woman-dies-bfa8in9m",
+   "snippet": "A three-member family attempted to end life in Maradu. Woman dies, husband and son are hospitalized. Financial issues suspected as the cause.",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2wy8n718h3jkcavup/0/death-jpg.webp?f=16:9&w=900&q=0.8",
    "source": "Mathrubhumi",
    "category": "Kerala",
-   "published": "2026-12-28T19:38:22+00:00",
+   "published": "2026-12-29T02:36:45+00:00",
    "coverage": 1,
    "also": [],
    "hot": 6.944
+  },
+  {
+   "title": "'ഇനിയൊരു തലമുറ എന്നെ ഓർക്കുമെങ്കിൽ അത് ഈ പദവികളുടെയൊന്നും പേരിലാവില്ലെന്ന് തോന്നാറുണ്ട്'; അന്ന് ജയകുമാർ പറ‍ഞ്ഞു",
+   "link": "https://www.mathrubhumi.com/movies-music/features/k-jayakumar-songs-influence-life-caeco5ds",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2x2ge8hz5yjz7zqvf/0/k-jayakumar-jpg.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Cinema",
+   "published": "2026-12-29T02:36:04+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.94
+  },
+  {
+   "title": "വിറ്റുവരവ് നാലുകോടിയിലേക്ക്; വേങ്ങര കൂരിയാട് ദേശീയ സരസ് മേളയില്‍ വന്‍ ജനത്തിരക്ക്",
+   "link": "https://www.asianetnews.com/local-news/saras-mela-vengara-kooriyad-articleshow-mqomqtz",
+   "snippet": "ഡിസംബര്‍ 22ന് ആരംഭിച്ച മേളയില്‍ വില്‍പന സ്റ്റാളുകളിലൂടെ മാത്രം 3.26 കോടി രൂപയുടെ വ്യാപാരം നടന്നു. ഭക്ഷണശാലകളിലൂടെ 70.65 ലക്ഷം രൂപയുടെ വിറ്റുവരവും ലഭിച്ചു. ക്രിസ്മസ് ദിനമായ ഡിസംബര്‍ 25ന് മാത്രം വില്‍പന…",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01maztd480bzf8pdzcmgkj8jwz,imgname-saras-mela-vengara-2026-1798511694080.jpg",
+   "source": "Asianet News",
+   "category": "Kerala",
+   "published": "2026-12-29T02:32:18+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.919
+  },
+  {
+   "title": "കടലിന് നടുവിൽ കാട്ടാനയെന്ത് 'കാട്ടാന'! കടലിൽ മുങ്ങിത്താഴുന്ന ആനയ്ക്ക് രക്ഷകരായി നാവികസേന; ഒരു മണിക്കൂർ നീണ്ട സാഹസിക ദൗത്യം, വീഡിയോ",
+   "link": "https://www.asianetnews.com/web-specials-magazine/sri-lanka-navy-rescues-elephant-from-sea-kirinda-viral-video-articleshow-myynx5r",
+   "snippet": "ശ്രീലങ്കയിലെ കിരിന്ദ തീരത്ത് കടലിൽ ഒഴുകിനടന്ന കാട്ടാനയെ ശ്രീലങ്കൻ നാവികസേന രക്ഷപ്പെടുത്തി. ഏകദേശം ഒരു മണിക്കൂർ നീണ്ട രക്ഷാപ്രവർത്തനത്തിനൊടുവിൽ ആനയെ സുരക്ഷിതമായി കരയിലെത്തിച്ചു. തുടർന്ന് വന്യജീവി സംരക്ഷണ വകുപ്പ്…",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01mazt4v2xw9v7qmk4zd4nsn99,imgname-sri-lanka-navy-rescues-elephant-from-sea-1798511422557.jpg",
+   "source": "Asianet News",
+   "category": "Kerala",
+   "published": "2026-12-29T02:31:10+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.913
+  },
+  {
+   "title": "ഉറക്കത്തിനിടെ കുഞ്ഞ് അബദ്ധത്തിൽ കമ്മൽ വിഴുങ്ങി, ശ്വാസകോശത്തിൽ കുടുങ്ങി; പുറത്തെടുത്ത്‌ എൻ.എസ്. ആശുപത്രി",
+   "link": "https://www.mathrubhumi.com/news/kerala/kollam-ns-hospital-saves-baby-earring-lung-surgery-qjtta9dj",
+   "snippet": "NS Hospital Kollam doctors successfully remove an earring stuck in a 9-month-old baby's lung through emergency surgery. Read the full story here.",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2wcb7a1ddjjyyfp2a/0/surgery-jpg.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-29T02:27:27+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.892
+  },
+  {
+   "title": "മന്ത്രി പി.ആറിൽ മിടുക്കനെന്ന് ബ്രിട്ടാസ്, ബ്രിട്ടാസ് പി.ആറിന്റെ മാഷെന്ന് മന്ത്രി; പിന്നാലെ ക്രിസ്മസ് ആശംസകളും",
+   "link": "https://www.mathrubhumi.com/news/india/john-brittas-high-speed-rail-parliament-banter-kfe4ylxs",
+   "snippet": "Read about MP John Brittas raising Kerala's high-speed rail demand in Parliament and the lighthearted banter with the Union Minister. Click to know more.",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2wivgiu8axfyss241/0/john-brittas-ashwini-vyshnav.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "India",
+   "published": "2026-12-29T02:26:49+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.888
+  },
+  {
+   "title": "പുതപ്പ് മോഷ്ടിച്ചാലും തടവ്, കല്ലെറിഞ്ഞാൽ കടുത്ത ശിക്ഷ; റെയിൽവേ നിയമ ഭേദഗതി ബിൽ രാജ്യസഭ പാസാക്കി",
+   "link": "https://www.mathrubhumi.com/news/india/rajya-sabha-passes-railway-amendment-bill-2026-is2kzud7",
+   "snippet": "Rajya Sabha passes the Railway Amendment Bill introducing stricter penalties, NIA probe for sabotage, and bullet train security. Read more now!",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2wncol3a6zyn34ccc/0/train-bedsheet.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "India",
+   "published": "2026-12-29T02:26:22+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.886
+  },
+  {
+   "title": "ഡിസംബറിൽ സപ്ലൈകോ വിറ്റുവരവ് 235 കോടി കവിഞ്ഞു",
+   "link": "https://www.mathrubhumi.com/news/kerala/235-jvzbortv",
+   "snippet": "കൊച്ചി: ഡിസംബറിൽ സപ്ലൈകോ വിറ്റുവരവ് 235 കോടി കവിഞ്ഞു. 28-ന് വൈകീട്ട് മൂന്നു വരെയുള്ള കണക്കാണിത്. ഇതിൽ സബ്‌സിഡി ഉത്പന്നങ്ങളുടെ വിറ്റുവരവ് 101.32 കോടി...",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2wstz4qvp8rs65uwz/0/supplyco-kerala.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-29T02:26:08+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.884
+  },
+  {
+   "title": "പാലക്കാട്-കോഴിക്കോട് ഗ്രീൻഫീൽഡ് ഹൈവേ ഉപേക്ഷിച്ചിട്ടില്ല: അന്തിമാനുമതി ഉടനെന്ന് നിതിൻ ഗഡ്കരിയുടെ ഉറപ്പ്",
+   "link": "https://www.mathrubhumi.com/news/kerala/palakkad-kozikhode-greenfield-highway-approval-nitin-gadkari-o7visx5n",
+   "snippet": "ന്യൂഡൽഹി: പാലക്കാട്-കോഴിക്കോട് ഗ്രീൻഫീൽഡ് ഹൈവേക്ക് അന്തിമാനുമതി ഉടനെ നൽകുമെന്ന് കേന്ദ്ര ഗതാഗതവകുപ്പ് മന്ത്രി നിതിൻ ഗഡ്കരി ഉറപ്പ് നൽകിയതായി വി.കെ....",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2wivcns9agvq5zkmt/0/greenfield-highway.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-29T02:24:34+00:00",
+   "coverage": 2,
+   "also": [
+    {
+     "source": "Asianet News",
+     "link": "https://www.asianetnews.com/kerala-news/palakkad-kozhikode-greenfield-highway-mp-vk-sreekandan-says-union-minister-nitin-gadkari-assured-approval-granted-soon-articleshow-ihw2ri9"
+    }
+   ],
+   "hot": 9.876
+  },
+  {
+   "title": "ആദികിരണിന്റെ തിരോധാനം: വീട്ടുകാരെ നുണപരിശോധനയ്ക്ക് വിധേയരാക്കാൻ പോലീസ്; കുട്ടിയെ കാണാതായിട്ട് 17 ദിവസം",
+   "link": "https://www.mathrubhumi.com/news/kerala/adikiran-missing-case-police-lie-detection-test-ien4exzi",
+   "snippet": "Police seek court approval for lie detection tests in Adikiran's missing case, involving family members, as part of the ongoing investigation.",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2wk5t24pqw7euxbb4/0/aadhikiran-missing-jpg.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-29T02:24:19+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.874
+  },
+  {
+   "title": "‘ഫാന്റസി വേൾഡി’ന്റെ ഒത്തുചേരലുകൾ പതിവ്; പകൽ സൗഹൃദംപങ്കിടൽ, രാത്രിയായാൽ ഒരുമിച്ച് പൂളിൽ കുളി; ലൈംഗിക കച്ചവടം",
+   "link": "https://www.mathrubhumi.com/news/kerala/aluva-couple-swapping-fantasy-world-whatsapp-group-investigation-j5s4eewt",
+   "snippet": "പൊന്നാനി: ആലുവയിൽ കഴിഞ്ഞദിവസം 'കപ്പിൾ സ്വാപ്പിങ്' പാർട്ടി നടത്തിയ 'ഫാന്റസി വേൾഡ്' എന്ന വാട്‌സാപ്പ് ഗ്രൂപ്പിന്റെ നേതൃത്വത്തിൽ മുൻപും ഇത്തരത്തിൽ...",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2wdcp8ldbd0ud93p8/0/tropical-kerala-poolside-gathering-png.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-29T02:23:59+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.872
+  },
+  {
+   "title": "അന്തരിച്ച കെ. ജയകുമാറിനെതിരേ സാമൂഹികമാധ്യമങ്ങളിലൂടെ അധിക്ഷേപം: ചാവക്കാട്ട് ഒരാൾ അറസ്റ്റിൽ",
+   "link": "https://www.asianetnews.com/local-news/insulting-k-jayakumar-ias-on-social-media-one-arrested-in-chavakkad-articleshow-2n7fb5s",
+   "snippet": "ചാവക്കാട് സബ് ഇന്‍സ്‌പെക്ടര്‍ പ്രീതബാബുവിന്റെ നേതൃത്വത്തിലുള്ള സംഘമാണ് പ്രതിയെ അറസ്റ്റ് ചെയ്തത്. മരണാനന്തരം ജയകുമാറിനെ അധിക്ഷേപിച്ച സംഭവത്തിൽ കേരളത്തില്‍ എട്ടോളം കേസുകള്‍ രജിസ്റ്റര്‍ ചെയ്തിട്ടുണ്ട്.",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01mazsxc5eph1dkrrxm1g33ssb,imgname-k-jayakumar-death-insult-1798511177902.jpg",
+   "source": "Asianet News",
+   "category": "Kerala",
+   "published": "2026-12-29T02:23:17+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.868
+  },
+  {
+   "title": "രണ്ട് തട്ടിൽ കോൺഗ്രസും എസ്പിയും, വഴിമുട്ടി സീറ്റ് ചർച്ച; പ്രിയങ്ക ഗാന്ധിയെ കാണാൻ നിൽക്കാതെ അഖിലേഷ് യാദവ് മടങ്ങി",
+   "link": "https://www.asianetnews.com/india-news/samajwadi-party-congress-seat-sharing-talks-hit-a-deadlock-ahead-of-uttar-pradesh-polls-articleshow-dayt6hz",
+   "snippet": "കോൺഗ്രസുമായുള്ള സീറ്റ് ചർച്ചയ്ക്ക് നിൽക്കാതെ അഖിലേഷ് യാദവ് ലക്നൗവിലേക്ക് മടങ്ങി. അഖിലേഷ് യാദവുമായി കൂടിക്കാഴ്ച നടത്താൻ പ്രിയങ്ക ഗാന്ധി നിശ്ചയിച്ചിരിക്കെയാണ് അഖിലേഷ് ലക്നൗവിലേക്ക് മടങ്ങിയത്.",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01mazs81kmntvyaafv8md6epxw,imgname-samajwadi-party-congress-seat-sharing-1798510478964.jpg",
+   "source": "Asianet News",
+   "category": "India",
+   "published": "2026-12-29T02:15:42+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.826
+  },
+  {
+   "title": "അതിരസം അതിഗംഭീരം; അതിമനോഹരത്തിലെ 'കാവൽ മിഴിയേ' വീഡിയോ ഗാനം പുറത്ത്",
+   "link": "https://www.mathrubhumi.com/movies-music/music/athimanoharam-mohanlal-movie-song-release-dx53dog4",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2wme7s7a4uvqy4kmm/0/mohanlal-png.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Cinema",
+   "published": "2026-12-29T02:13:38+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.815
+  },
+  {
+   "title": "എം ആർ അജിത് കുമാറിന് പുതിയ ചുമതല; മുഖ്യമന്ത്രിയെ ഉന്നമിട്ട് വിമര്‍ശകർ, യുഡിഎഫില്‍ അതൃപ്തി പുകയുന്നു",
+   "link": "https://www.asianetnews.com/kerala-news/adgp-mr-ajith-kumar-while-discontent-simmers-within-udf-critics-target-chief-minister-v-d-satheesan-articleshow-vzsi0iz",
+   "snippet": "എം ആർ അജിത് കുമാറിന്റെ സസ്പെൻഷൻ പിൻവലിച്ചതിലും പുതിയ ചുമതല നൽകിയതിലും യുഡിഎഫിൽ അതൃപ്തി പുകയുന്നു. വകുപ്പുതല അന്വേഷണം പ്രഖ്യാപിച്ചെങ്കിലും മുഖ്യമന്ത്രിയെ ലക്ഷ്യമിട്ടാണ് പ്രതിപക്ഷ വിമർശനം നീളുന്നത്.",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01max8y1yy04b4q7d73s06x031,imgname-mr-ajith-kumar-vd-satheesan-1798426265566.jpg",
+   "source": "Asianet News",
+   "category": "Kerala",
+   "published": "2026-12-29T02:12:07+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.807
+  },
+  {
+   "title": "പരാതി നൽകാനെത്തിയ യുവാവിന് പോലീസ് സ്റ്റേഷൻ മുറ്റത്ത് പട്ടിയുടെ കടിയേറ്റു",
+   "link": "https://www.mathrubhumi.com/news/kerala/nedumkandam-police-station-dog-bite-incident-tz2rm4d4",
+   "snippet": "A street dog attacked a 20-year-old man at Nedumkandam police station, causing injuries to his finger while she was filing a complaint.",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2whggcwd0ey60d3qt/0/stray-dog-jpg.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-29T02:07:15+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.78
+  },
+  {
+   "title": "കേരളത്തിലെ ദേശീയപാത നിർമാണം: അടിയന്തരമായി ഇടപെടണമെന്ന് സംസ്ഥാനം",
+   "link": "https://www.mathrubhumi.com/news/kerala/kerala-nh66-construction-delay-nhai-ayf2bun3",
+   "snippet": "Kerala urges NHAI to resolve NH 66 construction delays causing severe traffic jams and safety hazards. Read the full report and take action.",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2w8e1rsizuroehnwn/0/nh-66-jpg.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-29T02:06:41+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.777
+  },
+  {
+   "title": "കസേരയിൽനിന്ന് വീണപ്പോൾ ദേഹത്ത് നിലവിളക്ക് കുത്തിക്കയറി; 72-കാരന് ദാരുണാന്ത്യം",
+   "link": "https://www.mathrubhumi.com/news/kerala/attingal-man-dies-falling-brass-lamp-q7hv4sy5",
+   "snippet": "A 72-year-old man died in Attingal after accidentally falling onto a lit brass lamp. Read full details of the tragic accident and hospital treatment.",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2w5veolo5rjs214s2/0/haridas.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-29T02:06:15+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.774
+  },
+  {
+   "title": "വരികൾക്കും ഈണത്തിനുമൊപ്പം മനസ്സിൽ വിരിയുന്ന ബിംബങ്ങൾ, ജയകുമാർ ഗാനങ്ങളിലെ ദൃശ്യചാരുത",
+   "link": "https://www.mathrubhumi.com/movies-music/features/kjayakumar-songs-visual-beauty-tmuu0svd",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2wa6p5s3977sjot6w/0/k-jayakumar-jpg.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Cinema",
+   "published": "2026-12-29T01:56:06+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.719
+  },
+  {
+   "title": "ലക്ഷദ്വീപിൽ തെരുവിലിറങ്ങി ആയിരത്തോളം സ്ത്രീകൾ; പാത്രംകൊട്ടി പ്രതിഷേധം, നിയന്ത്രണം ചോദ്യംചെയ്തുള്ള ഹർജി തള്ളി",
+   "link": "https://www.mathrubhumi.com/news/india/lakshadweep-women-protest-administration-policies-vuu3kakn",
+   "snippet": "കോഴിക്കോട്: ലക്ഷദ്വീപ് ഭരണകൂടത്തിനെതിരേ പ്രതിഷേധവുമായി തെരുവിലിറങ്ങി സ്ത്രീകൾ. കടമത്ത് ദ്വീപിലാണ് ‘അഡ്മിനിസ്‌ട്രേറ്റർ ഗോ ബാക്ക്’ വിളികളുമായി...",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2vqsnn7n82wfpfyxp/0/kadamath_protest-jpg.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "India",
+   "published": "2026-12-29T01:37:50+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.623
+  },
+  {
+   "title": "വിമാന ടിക്കറ്റ് നിരക്ക് ലോകത്തെവിടെയും സർക്കാർ നിയന്ത്രണത്തിലല്ല; അസാധാരണ സാഹചര്യങ്ങളിൽ ഇടപെടുമെന്ന് കേന്ദ്രം",
+   "link": "https://www.mathrubhumi.com/news/india/air-ticket-fares-not-under-government-control-parliament-ocf55uhb",
+   "snippet": "ന്യൂഡൽഹി: വിമാന ടിക്കറ്റുനിരക്ക് ലോകത്തെവിടെയും സർക്കാരിന്റെ നിയന്ത്രണത്തിലല്ലെന്ന് കേന്ദ്രം പാർലമെന്റിൽ. 1994 മുതൽ വിമാന നിരക്ക്...",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2v8le22g4e2h5smxy/0/air-india-flight-jpg.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "India",
+   "published": "2026-12-29T01:37:33+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.621
+  },
+  {
+   "title": "കെ ജയകുമാറിന് വിട നല്‍കാനൊരുങ്ങി കേരളം; ഔദ്യോഗിക ബഹുമതികളോടെ സംസ്കാരം ഇന്ന്",
+   "link": "https://www.asianetnews.com/kerala-news/travancore-devaswom-board-president-k-jayakumar-funeral-today-articleshow-7n72i8y",
+   "snippet": "രാവിലെ 11 മണിക്ക് തൈക്കാട് ശാന്തി കവാടത്തിലാണ് സംസ്കാര ചടങ്ങുകൾ. ഔദ്യോഗിക ബഹുമതികളോടെയാണ് സംസ്കാരം നടക്കുക. മുഖ്യമന്ത്രി വി ഡി സതീശൻ, ആഭ്യന്തരമന്ത്രി രമേശ് ചെന്നിത്തല, പ്രതിപക്ഷ നേതാവ് പിണറായി വിജയൻ എന്നിവർ ഇന്ന്…",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01mawj1mpc395c7vvtnx0499qx,imgname-k-jayakumar-1798402265804.jpg",
+   "source": "Asianet News",
+   "category": "Kerala",
+   "published": "2026-12-29T01:16:00+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 6.51
+  },
+  {
+   "title": "പുതിയ ദേവസ്വം ബോർഡ് അധ്യക്ഷൻ: ഇന്ന് യോഗം; നാല് പേരുകൾ പരിഗണനയിൽ, പി. മോഹൻരാജിന് മുൻതൂക്കം",
+   "link": "https://www.mathrubhumi.com/news/kerala/travancore-devaswom-board-new-president-p-mohanraj-mb8u7r1p",
+   "snippet": "Discover the latest updates on the new Travancore Devaswom Board President appointment. Read about top contenders and key meetings today. Read more.",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2qw8bmgg9rzskg7z0/0/sabarimala-crowd-1-jpg.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T22:43:33+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.817
+  },
+  {
+   "title": "എം.ആർ.അജിത് കുമാറിന്റെ സസ്‌പെൻഷൻ; ഇടതുപക്ഷത്ത് രണ്ടുപക്ഷം",
+   "link": "https://www.mathrubhumi.com/news/kerala/adgp-ajith-kumar-suspension-revoked-cpi-resentment-tzchpylx",
+   "snippet": "CPI reacts sharply as ADGP Ajith Kumar's suspension is revoked while CPM maintains silence. Read full updates on the Left political turmoil.",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2rr86dv70qs893dap/0/cm-pinarayi-vijayan-ajith-kumar.webp?f=16:9&w=900&q=0.8",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T22:42:24+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.812
+  },
+  {
+   "title": "വൈവിധ്യത്തിളക്കവുമായി അപൂർവതയുടെ സിംഫണിസദ്യ",
+   "link": "https://www.mathrubhumi.com/kozhikode/news/symphony-with-saritha-rahman-music-concert-kozhikode-localyvcwo8le",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2rhagzmocfn7mn9hf/0/29santhosh6_075936.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T22:15:01+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.703
+  },
+  {
+   "title": "കോൺഗ്രസിന്റെ ജന്മദിനാഘോഷം നടത്തി",
+   "link": "https://www.mathrubhumi.com/ernakulam/news/k-babu-criticizes-modi-govt-congress-foundation-day-localamvqlr6f",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2renf4yis43xtcqo8/0/dcc-1.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T22:00:06+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.645
+  },
+  {
+   "title": "സൺഡേ സ്കൂൾ അധ്യാപകർക്കായി ഒരുക്കശുശ്രൂഷ നടത്തി",
+   "link": "https://www.mathrubhumi.com/ernakulam/news/sunday-school-teachers-preparatory-service-held-at-puthencruz-localdmyf6ksb",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2rf2ccivplwct3uwz/0/29klcy2.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T22:00:04+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.645
+  },
+  {
+   "title": "പൊന്മന മണ്ഡല ഉത്സവം സമാപിച്ചു",
+   "link": "https://www.mathrubhumi.com/kozhikode/news/ponmana-ayyappa-temple-mandala-festival-concludes-kozhikode-localy2p2hwc8",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2rh35f21042x4se8i/0/29amala13.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T22:00:02+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.645
+  },
+  {
+   "title": "സർവീസ് റോഡിൽ മാലിന്യംതള്ളുന്നു; ദുർഗന്ധം സഹിച്ച് നാട്ടുകാർ",
+   "link": "https://www.mathrubhumi.com/kannur/news/waste-dumping-service-road-mundayad-kannur-localccbuakxw",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2rlmf1dcq1fluxz2s/1/mundayad-_waste_dumbing.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T21:56:18+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.631
+  },
+  {
+   "title": "സഹപാഠികൾ ഒത്തുകൂടി",
+   "link": "https://www.mathrubhumi.com/kannur/news/koodali-high-school-1981-batch-alumni-meet-kannur-localzixuaflw",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2rlg229nwpke45qmb/0/1004894259.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T21:56:04+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.63
+  },
+  {
+   "title": "വാർഷികാഘോഷം നടത്തി",
+   "link": "https://www.mathrubhumi.com/kannur/news/rajiv-bhavan-mahatma-trust-annual-celebration-muzhappala-localqpnozob7",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2rl99xw9790iukalc/1/screenshot_20261228_193620_whatsapp.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T21:55:47+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.629
+  },
+  {
+   "title": "നടപടിയെടുക്കാതെ കോർപ്പറേഷൻ അധികൃതർ ചാല ബൈപ്പാസിലെ കുക്കൂസ് മാലിന്യം ഒഴുക്കൽ തുടരുന്നു;",
+   "link": "https://www.mathrubhumi.com/kannur/news/septage-waste-dumping-chala-bypass-service-road-local8tvt2gum",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2rl4bo0vt0k9lq4o6/0/img_8609.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T21:55:36+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.628
+  },
+  {
+   "title": "വയോജനസംഗമം നടന്നു",
+   "link": "https://www.mathrubhumi.com/kannur/news/senior-citizens-meet-held-in-kannur-kisan-road-local1b1wl0hi",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2rkwoc9iu6fizify8/0/29gopika15.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T21:55:17+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.627
+  },
+  {
+   "title": "കാറടിച്ച് വൈദ്യുതത്തൂൺ തകർന്നു",
+   "link": "https://www.mathrubhumi.com/kannur/news/car-hits-electric-post-in-chala-kannur-local9n7tzwrm",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2rkqbnkao9n3t8dlq/0/img-20261228-wa0004.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T21:55:01+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.626
+  },
+  {
+   "title": "കാഞ്ഞോളി കുടുംബമേള നടത്തി",
+   "link": "https://www.mathrubhumi.com/kozhikode/news/kanjoli-family-gathering-held-kozhikode-localz5xvulqk",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2rkhxdpdnxhkra51z/0/29soumya7.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T21:54:41+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.625
+  },
+  {
+   "title": "കുടുംബസംഗമം നടത്തി",
+   "link": "https://www.mathrubhumi.com/kozhikode/news/mayangal-tharavadu-family-reunion-held-at-kakkur-localanodrhq6",
+   "snippet": "",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2rk8l5d9gkzonr7ww/0/29prasad3_.jpg?w=384",
+   "source": "Mathrubhumi",
+   "category": "Kerala",
+   "published": "2026-12-28T21:54:20+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.623
+  },
+  {
+   "title": "ഹൈക്കോടതി ഉത്തരവ്, ഗുരുവായൂര്‍ കിഴക്കേ നടപ്പന്തലിലെ പൂക്കട ദേവസ്വം അധികൃതര്‍ പൂട്ടി, കൈയേറ്റം ഒഴിപ്പിക്കുന്നതിന്റെ ഭാഗം",
+   "link": "https://www.asianetnews.com/local-news/high-court-order-guruvayur-devaswom-installed-an-iron-grille-and-shut-down-the-flower-shop-articleshow-p72ifck",
+   "snippet": "ഗുരുവായൂർ കിഴക്കേ നടപ്പന്തലിൽ പ്രവർത്തിച്ചിരുന്ന പൂക്കട ഹൈക്കോടതി ഉത്തരവിനെ തുടർന്ന് ദേവസ്വം അധികൃതർ ഇരുമ്പ് ഗ്രിൽ സ്ഥാപിച്ച് അടച്ചുപൂട്ടി.",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01m9d2ztmgs5neq794raw3m8ne,imgname-kerala-high-court-1796809419408.jpg",
+   "source": "Asianet News",
+   "category": "Kerala",
+   "published": "2026-12-28T21:45:38+00:00",
+   "coverage": 1,
+   "also": [],
+   "hot": 5.591
   },
   {
    "title": "ഭാര്യയെ കൊലപ്പെടുത്തിയ ശേഷം കൊടും വനത്തിൽ ഒളിവിൽ കഴിഞ്ഞു; പിടികിട്ടാപ്പുള്ളി വലയിൽ",
@@ -36,336 +485,7 @@
    "published": "2026-12-28T19:38:18+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.944
-  },
-  {
-   "title": "കെ. സുശീല",
-   "link": "https://www.mathrubhumi.com/kollam/obituary/kollam-vadakkevila-resident-k-susheela-passes-away-obitfuuhp5qo",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2owdkiy1j13o84rdk/0/obit29qm18.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:38:10+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.943
-  },
-  {
-   "title": "ജോൺ മാത്യു",
-   "link": "https://www.mathrubhumi.com/kollam/obituary/retired-pwd-administrative-assistant-john-mathew-passes-away-mylam-obita1kw4f14",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2owb9h9mr5wen13b6/0/obit29qm32.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:38:04+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.942
-  },
-  {
-   "title": "കെ. ദേവകി",
-   "link": "https://www.mathrubhumi.com/kollam/obituary/k-devaki-passed-away-kilikolloor-kollam-obit9mmf70vt",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ow92902gwgc22aty/0/obit29qm33.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:38:00+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.942
-  },
-  {
-   "title": "ആശാറ്റിന്റു",
-   "link": "https://www.mathrubhumi.com/kollam/obituary/sbi-manager-asha-tintu-passes-away-kollam-obitu4scbqrz",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ow6qznql1h4ae4sc/0/obit29qm36.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:37:53+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.941
-  },
-  {
-   "title": "കെ. ജയകുമാറിന്റെ നിര്യാണത്തിൽ അനുശോചനം",
-   "link": "https://www.mathrubhumi.com/pravasi/bahrain/bahrain-sncs-condoles-demise-of-k-jayakumar-bldtmvsi",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ovnc3i1ejjhba7no/0/jayakumar.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Gulf",
-   "published": "2026-12-28T19:37:52+00:00",
-   "coverage": 2,
-   "also": [
-    {
-     "source": "Asianet News",
-     "link": "https://www.asianetnews.com/pr-initiatives/k-jayakumar-ias-death-ktdc-offers-condolences-articleshow-82efvcd"
-    }
-   ],
-   "hot": 9.941
-  },
-  {
-   "title": "എസ്‌. കരുണാകരൻപിള്ള",
-   "link": "https://www.mathrubhumi.com/kollam/obituary/s-karunakaran-pillai-passed-away-vettikkavala-obitf1djkp8z",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ovvyjcg62jdnvpgd/0/obit29qm39.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:37:27+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.939
-  },
-  {
-   "title": "ബീന രാജൻ",
-   "link": "https://www.mathrubhumi.com/kollam/obituary/beena-rajan-passed-away-elampal-kollam-obit1dwxk8qo",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ovt69xyf9zj6n0hm/0/obit29qm40.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:37:22+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.938
-  },
-  {
-   "title": "നാണിക്കുട്ടിയമ്മ",
-   "link": "https://www.mathrubhumi.com/kollam/obituary/nanikkutty-amma-passed-away-chemmakkad-obit6mb9fh1h",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ovow4w23rlxotqda/0/obit29qm44.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:37:11+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.937
-  },
-  {
-   "title": "ബൈക്കുകൾ കൂട്ടിയിടിച്ച് മകൻ മരിച്ചു: അമ്മയ്ക്ക് ഗുരുതരപരിക്ക്",
-   "link": "https://www.mathrubhumi.com/kollam/obituary/engineering-student-dies-in-bike-accident-attingal-obitu9uoqr3q",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ovjnmktvjkf6o4sq/0/29atl04_fayas_accidentdeath.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:36:59+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.936
-  },
-  {
-   "title": "മോനപ്പൻ",
-   "link": "https://www.mathrubhumi.com/kollam/obituary/mararikulam-native-monappan-thomas-passes-away-alappuzha-obit7nw5aiz0",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ovemyr7qiqjx030w/0/obit29amo1_monappan.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:36:48+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.935
-  },
-  {
-   "title": "സുനിൽകുമാർ",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/sunilkumar-passes-away-kovalam-venganoor-obitc11y3j3f",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ouufzftf4jrarw28/0/29gp5-_sunil_kumar.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:35:58+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.931
-  },
-  {
-   "title": "മാധവൻപിള്ള",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/madhavan-pillai-passed-away-neyyattinkara-obitroygtfog",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2oureqhkhqk13hx5l/0/obit29ta628-madhavanpilla.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:35:53+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.93
-  },
-  {
-   "title": "ഓമന അമ്മ",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/omana-amma-passes-away-kilimanoor-obit2q723ao5",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ouois1wbmekid8l3/0/29kmr01_tvmob_omana_amma90.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:35:46+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.929
-  },
-  {
-   "title": "ലതിക കുമാരി",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/vamanapuram-lathika-kumari-passes-away-obituary-obitf1qaahat",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2oulwgpg6db1n53ii/0/obit29ta627-lathikakumari.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:35:39+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.929
-  },
-  {
-   "title": "വിശ്വനാഥൻ",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/viswanathan-passed-away-nedumangad-obitd8vnhhwj",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ouhurhsr6pse2cz0/0/29ndd14_viswanathan.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:35:28+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.928
-  },
-  {
-   "title": "അംബികാ ദേവി",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/ambika-devi-passed-away-nedumangad-obite3xdnlth",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2oufixcjkhggzpvrj/0/29ndd10_ambika.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:35:24+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.927
-  },
-  {
-   "title": "ഷീജ",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/sheeja-passed-away-vilappilsala-thiruvananthapuram-obitgeohoqpk",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ou2dg6qckafa3kit/0/obit29ta613-sheeja.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:34:52+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.924
-  },
-  {
-   "title": "ഓമന",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/omana-passes-away-karakonam-obitpxe282n6",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2otzamasli8imgzw0/0/29vld3_obit_omana_80.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:34:46+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.924
-  },
-  {
-   "title": "പി. ജയമോഹൻ",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/p-jayamohan-passed-away-thiruvananthapuram-obitgsy25fbo",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2otwjheqftml6k3fy/0/obit29ta611-jayamohan.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:34:39+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.923
-  },
-  {
-   "title": "എസ്. അനിത",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/s-anitha-passes-away-kattakkada-obituary-obitvcio5u39",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2otrppl3e10i1ushg/0/obit29ta610-anitha-s.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:34:27+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.922
-  },
-  {
-   "title": "ഡി.ഷിജു",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/d-shiju-passed-away-thiruvananthapuram-obituary-obitmmeoukjd",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2otowjc3648n1ei5t/0/obit29ta609-shiju-d.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:34:20+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.921
-  },
-  {
-   "title": "സൗദാമിനി",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/retired-headmistress-soudamini-passes-away-parassala-obitarow3eo6",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2otm2mt2kii06emr7/0/obit29ta608-saudamini.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:34:14+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.921
-  },
-  {
-   "title": "കുറുമ്പ്രനാട് ഫെസ്റ്റ് കൊയിലാണ്ടിക്കൂട്ടം ഗ്ലോബൽ മീറ്റ് സീസൺ 6 ദോഹയിൽ ശ്രദ്ധേയമായി",
-   "link": "https://www.mathrubhumi.com/pravasi/bahrain/koyilandy-koottam-global-meet-season-6-doha-hickmyum",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2otaq61bq4ldkkq9n/0/koilandykoottamk-jpg.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Gulf",
-   "published": "2026-12-28T19:33:53+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.919
-  },
-  {
-   "title": "ഡോ. ജി.സുരേഷ്‌",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/former-cmd-director-dr-g-suresh-passes-away-thiruvananthapuram-obitido4f3ud",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ot81idrcxyfbxyci/1/obit29ta603-dr-g-suresh.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:33:42+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.918
-  },
-  {
-   "title": "പി.ശ്രീധരൻ നായർ",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/retired-teacher-p-sreedharan-nair-passes-away-bengaluru-obit882ikpe9",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2osabt2ef5l4rtbk5/0/29ngl_obit_sreedharan_nair_.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:32:21+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.91
-  },
-  {
-   "title": "വി.വേലായുധൻപിള്ള",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/v-velayudhan-pillai-passed-away-kattakkada-obitg2sfr62w",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2os7jj4762qvzpg8b/0/29ktda4n_charamam_velayudhan_pilla.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:32:14+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.909
-  },
-  {
-   "title": "ശങ്കർ",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/obituary/retired-court-shirastadar-shankar-passed-away-varkala-obittm9nhnf3",
-   "snippet": "",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2os4g2s7lbn8awz9h/0/29vrk10-sankar-charamam.jpg?w=384",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T19:32:08+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 6.909
+   "hot": 5.155
   },
   {
    "title": "ക്യൂബയിലെ യു എസ് ആക്രമണത്തിൽ പ്രതികരിച്ച് ഇന്ത്യ, 'സംയമനം പാലിക്കണം, ചർച്ചകളിലൂടെയും നയതന്ത്ര മാർഗങ്ങളിലൂടെയും പ്രശ്നം പരിഹരിക്കണം'",
@@ -375,14 +495,9 @@
    "source": "Asianet News",
    "category": "India",
    "published": "2026-12-28T18:56:30+00:00",
-   "coverage": 2,
-   "also": [
-    {
-     "source": "Mathrubhumi",
-     "link": "https://www.mathrubhumi.com/news/world/india-concern-us-attack-cuba-urges-dialogue-fpq5tuo1"
-    }
-   ],
-   "hot": 9.713
+   "coverage": 1,
+   "also": [],
+   "hot": 5.029
   },
   {
    "title": "യുഎസുമായുള്ള നയതന്ത്രബന്ധം വിച്ഛേദിച്ച് ക്യൂബ, യുഎസ് ഉദ്യോഗസ്ഥർക്ക് രാജ്യം വിടാൻ നിർദ്ദേശം, ആക്രമണത്തെ ന്യായീകരിച്ച് ട്രംപ്",
@@ -399,7 +514,7 @@
      "link": "https://www.mathrubhumi.com/news/world/cuba-cuts-diplomatic-ties-us-havana-airstrike-h3fpyxjy"
     }
    ],
-   "hot": 9.624
+   "hot": 7.981
   },
   {
    "title": "മണിപ്പൂരിൽ വെടിവെപ്പ്; നാഗാ വിഭാഗത്തിൽപ്പെട്ട ഏഴുപേർ കൊല്ലപ്പെട്ടു",
@@ -411,7 +526,7 @@
    "published": "2026-12-28T18:26:44+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.557
+   "hot": 4.944
   },
   {
    "title": "ലോക റാപിഡ് കിരീടം നേടി പ്രണവ് വെങ്കിടേഷ്; വിശ്വനാഥൻ ആനന്ദിന് ശേഷം നേട്ടം സ്വന്തമാക്കുന്ന ശേഷം ആദ്യ ഇന്ത്യക്കാരൻ",
@@ -423,7 +538,7 @@
    "published": "2026-12-28T17:30:53+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.281
+   "hot": 4.793
   },
   {
    "title": "നിസാൻ്റെ പുതിയ നീക്കങ്ങൾ; പിന്നിലെ രഹസ്യമെന്ത്?",
@@ -435,7 +550,7 @@
    "published": "2026-12-28T17:20:15+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.231
+   "hot": 4.766
   },
   {
    "title": "ബജാജിന്റെ പുതിയ ഡ്യുവൽ സ്പോർട് ബൈക്ക് വരുന്നു",
@@ -447,7 +562,7 @@
    "published": "2026-12-28T17:05:35+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.163
+   "hot": 4.729
   },
   {
    "title": "ഹൈബ്രിഡ് കരുത്തുമായി ക്രെറ്റയും സെൽറ്റോസും",
@@ -459,7 +574,7 @@
    "published": "2026-12-28T17:02:48+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.151
+   "hot": 4.722
   },
   {
    "title": "ഇന്ത്യൻ ഇലക്ട്രിക്ക് വിപണി പിടിക്കാൻ നാല് വമ്പൻ എസ്‌യുവികൾ",
@@ -471,7 +586,7 @@
    "published": "2026-12-28T17:01:06+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.143
+   "hot": 4.718
   },
   {
    "title": "പുതിയ ‌‌ദേവസ്വം ബോർഡ് പ്രസിഡന്റ്; തീരുമാനമെടുക്കാൻ സർക്കാർ, യോഗം വിളിച്ച് മുഖ്യമന്ത്രി",
@@ -483,7 +598,7 @@
    "published": "2026-12-28T16:57:39+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.127
+   "hot": 4.709
   },
   {
    "title": "വിപണി പിടിക്കാൻ 3 പുതിയ 7 സീറ്റർ എസ്‌യുവികൾ!",
@@ -495,7 +610,7 @@
    "published": "2026-12-28T16:54:56+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.115
+   "hot": 4.703
   },
   {
    "title": "15 വർഷത്തോളം നായികയായി, പക്ഷേ മകന് കാണിച്ചുകൊടുക്കാൻ പോലും ഒന്നുമില്ല'; മനസ് തുറന്ന് ബീന ആന്റണി",
@@ -507,7 +622,7 @@
    "published": "2026-12-28T16:53:53+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.11
+   "hot": 4.7
   },
   {
    "title": "35 കിമീ മൈലേജുമായി മാരുതി സുസുക്കി ഫ്രോങ്ക്സ് ഹൈബ്രിഡ് എത്തുന്നു",
@@ -519,7 +634,7 @@
    "published": "2026-12-28T16:53:00+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.106
+   "hot": 4.698
   },
   {
    "title": "കുറ്റിച്ചലിൽ കുടുംബവഴക്കിനിടെ വെട്ടേറ്റയാൾ മരിച്ചു; പ്രതി ഇളയച്ഛൻ, കോടതിയിൽ കിഴടങ്ങിയ പ്രതിയെ റിമാൻഡ് ചെയ്തു",
@@ -531,7 +646,7 @@
    "published": "2026-12-28T16:36:36+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.034
+   "hot": 4.658
   },
   {
    "title": "എന്റെ ജീവിതത്തിലെ ആദ്യത്തെ ഐഎഎസ്സുകാരൻ",
@@ -543,7 +658,7 @@
    "published": "2026-12-28T16:36:16+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.032
+   "hot": 4.657
   },
   {
    "title": "'കമ്യൂണിസത്തോട് സാമ്രാജ്യത്വത്തിന് അടങ്ങാത്ത പകയാണ്, ആ പകയാണ് പതിറ്റാണ്ടുകളായി ക്യൂബയോട് അമേരിക്ക കാട്ടുന്നത്'",
@@ -555,7 +670,7 @@
    "published": "2026-12-28T16:34:48+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.026
+   "hot": 4.654
   },
   {
    "title": "'മരിച്ചാൽ മൃതദേഹം പോലും ഇവിടേക്ക് കയറ്റില്ല'; ഷെയ്ഖ് ഹസീനയെ ഒരിക്കലും ബംഗ്ലാദേശിലേക്ക് പ്രവേശിപ്പിക്കില്ലെന്ന് താരിഖ് റഹ്‌മാന്റെ സഹായി",
@@ -567,7 +682,7 @@
    "published": "2026-12-28T16:33:25+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.02
+   "hot": 4.65
   },
   {
    "title": "'വെറുപ്പിന്റെ രാഷ്ട്രീയത്തിനെതിരെ പണ്ഡിതർ നിലപാടെടുക്കണം'; വിദ്വേഷപ്രചാരണത്തിനെതിരെ സാദിഖലി തങ്ങൾ",
@@ -579,7 +694,7 @@
    "published": "2026-12-28T16:33:20+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.019
+   "hot": 4.65
   },
   {
    "title": "എൻവിഡിയ ചിപ്പുകൾ മറിച്ചുവിറ്റു ! കൈമാറിയത് 576 എഐ സെർവറുകൾ- മെഗാസ്പീഡിനെതിരെ സിംഗപ്പൂരിൽ കേസ്",
@@ -591,7 +706,7 @@
    "published": "2026-12-28T16:31:36+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.012
+   "hot": 4.646
   },
   {
    "title": "'കാൻസർ പൂർണ്ണമായിട്ടും മാറണമെന്നേയുള്ളൂ, മനസ് ഓകെ ആയതിനാൽ ഇങ്ങനെ നിൽക്കുന്നു'; മനസ് തുറന്ന് രേണു സുധി",
@@ -603,7 +718,7 @@
    "published": "2026-12-28T16:30:47+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 6.008
+   "hot": 4.644
   },
   {
    "title": "പ്രത്യാക്രമണത്തിന് വന്നാൽ കനത്ത തിരിച്ചടിയുണ്ടാവും, വിദേശശക്തികൾ ക്യൂബയെ താവളമാക്കുന്നു- മുന്നറിയിപ്പുമായി ട്രംപ്",
@@ -615,31 +730,7 @@
    "published": "2026-12-28T16:28:02+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 5.996
-  },
-  {
-   "title": "ബംഗ്ലാദേശ് മുൻ ക്രിക്കറ്റ് ക്യാപ്റ്റനും എംപിയുമായ മഷ്‌റഫെ മൊർത്താസ അറസ്റ്റിൽ",
-   "link": "https://www.mathrubhumi.com/sports/news/mashrafe-mortaza-arrested-dhaka-bangladesh-acjlsbch",
-   "snippet": "Former Bangladesh cricket captain and MP Mashrafe Mortaza arrested in Dhaka. Read the full report on political arrests and Sheikh Hasina's regime.",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2l51b6bm3c872bfmx/0/mashrafe-mortaza-1-jpg.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Sports",
-   "published": "2026-12-28T16:26:03+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.988
-  },
-  {
-   "title": "വാഹനപിഴത്തുക അടയ്ക്കണമെന്ന് വാട്‌സ്ആപ്പ് സന്ദേശം; ക്ലിക്ക് ചെയ്ത തലശ്ശേരി സ്വദേശിയുടെ രണ്ടുകോടി രൂപ തട്ടിയെടുക്കാൻ ശ്രമം",
-   "link": "https://www.mathrubhumi.com/crime/news/whatsapp-traffic-fine-scam-thalassery-cyber-fraud-rvc4zoja",
-   "snippet": "A Thalassery resident lost Rs 2 crore in a WhatsApp traffic fine scam. Quick bank intervention saved Rs 1.69 crore. Read how to stay safe from cyber fraud.",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2kxvz9ufuc8sghoak/0/cyber-crime-jpg.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T16:19:39+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.96
+   "hot": 4.638
   },
   {
    "title": "പ്രായപൂര്‍ത്തിയാവാത്ത കുട്ടികള്‍ക്ക് വില്‍പന ലക്ഷ്യം; മലപ്പുറത്ത് കിടപ്പുമുറിയിലെ കട്ടിലിനടിയില്‍ ഒളിപ്പിച്ച കഞ്ചാവുമായി യുവാവ് അറസ്റ്റില്‍",
@@ -651,31 +742,7 @@
    "published": "2026-12-28T16:12:07+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 5.928
-  },
-  {
-   "title": "റെയിൽവേ നിയമ ഭേദഗതി ബിൽ രാജ്യസഭയിൽ; സ്വകാര്യവൽക്കരണ ആരോപണവുമായി പ്രതിപക്ഷം, പ്രതിഷേധിച്ച് ഇറങ്ങിപ്പോയി",
-   "link": "https://www.mathrubhumi.com/news/india/railways-amendment-bill-1989-rajya-sabha-ashwini-vaishnaw-vraa7cl2",
-   "snippet": "ന്യൂഡൽഹി: 1989-ലെ റെയിൽവേ നിയമത്തിൽ നിർണായക മാറ്റങ്ങൾ വരുത്തുന്നതിനുള്ള റെയിൽവേ നിയമ ഭേദഗതി ബിൽ പ്രതിപക്ഷത്തിന്റെ ശക്തമായ പ്രതിഷേധത്തിനിടയിൽ കേന്ദ്ര...",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2ko0pwuqjgsbiem6k/0/ashwini-vaishnaw-jpg.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "India",
-   "published": "2026-12-28T16:03:45+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.893
-  },
-  {
-   "title": "'എന്ത് ചെയ്താലാണോ പശ്ചാത്താപമുണ്ടാകുക, അത് ഞാൻ ചെയ്യില്ല'; ജീവിതത്തെ കുറിച്ചുള്ള ജയകുമാറിന്റെ തത്വശാസ്ത്രം | VIDEO",
-   "link": "https://www.mathrubhumi.com/news/kerala/k-jayakumar-life-philosophy-no-regrets-oui6o4bz",
-   "snippet": "Late K Jayakumar shared his simple life philosophy at Mathrubhumi Festival of Letters, stressing living by values without any regrets in death.",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2kk8fbhoayucm2wum/0/k-jayakumar-mbifl-2026-ka-fest-jpg.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T15:59:15+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.874
+   "hot": 4.6
   },
   {
    "title": "സഞ്‌ജുവിന്റെ 24 സിക്‌സറുകള്‍, 400 സിക്‌സറുകള്‍ നേടി ഇന്ത്യ, ഇഷാന്‍, വൈഭവ്‌, അഭിഷേക്‌; 2026 ടി20 ഇന്ത്യ തൂക്കി",
@@ -687,19 +754,7 @@
    "published": "2026-12-28T15:55:55+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 5.861
-  },
-  {
-   "title": "ഗംഭീറുമായി 20 വർഷത്തെ ആത്മബന്ധം, ആ പരാമർശം മറ്റാരെയോ ലക്ഷ്യമിട്ട്, ഒടുവിൽ മൗനം വെടിഞ്ഞ് ഹർഷ ഭോഗ്‌ലെ",
-   "link": "https://www.mathrubhumi.com/sports/cricket/harsha-bhogle-breaks-silence-gautam-gambhir-criticism-a9leq37z",
-   "snippet": "Harsha Bhogle breaks silence on Gautam Gambhir's indirect criticism of commentators, addressing their 20-year bond and Virat Kohli remarks. Read more!",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2kgmz5ppzaff2y7lr/0/harsha-bhogle-gautam-gambhir-jpg.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Sports",
-   "published": "2026-12-28T15:51:39+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.843
+   "hot": 4.563
   },
   {
    "title": "തെരുവുനായ ആക്രമണത്തിന് പിന്നാലെ 8 വയസുകാരൻ മരിച്ച സംഭവം, സമഗ്ര അന്വേഷണത്തിന് ഉത്തരവിട്ട് മനുഷ്യാവകാശ കമ്മീഷൻ",
@@ -711,79 +766,7 @@
    "published": "2026-12-28T15:49:31+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 5.834
-  },
-  {
-   "title": "മെറ്റയുടെ ഓട്ടോമേറ്റഡ് മോഡറേഷനെ ചോദ്യം ചെയ്ത് ഐടി മന്ത്രാലയം, തിരുത്തൽ നടപടികൾക്ക് സമയപരിധി നിശ്ചയിക്കും",
-   "link": "https://www.mathrubhumi.com/technology/news/meity-raises-concern-meta-content-takedowns-india-i34vkj4r",
-   "snippet": "ഫെയ്‌സ്ബുക്ക്, ഇൻസ്റ്റഗ്രാം പ്ലാറ്റ്‌ഫോമുകളിൽ നിന്ന് വ്യാപകമായി ഉള്ളടക്കം നീക്കം ചെയ്യുന്നതിൽ മെറ്റയോട് കേന്ദ്ര ഐടി മന്ത്രാലയം ആശങ്കയറിയിച്ചു. കൂടുതൽ വിവരങ്ങൾ വായിക്കാം.",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2jwe0zp960dmmr4j8/0/meta-logo-jpg.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Tech",
-   "published": "2026-12-28T15:42:27+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.805
-  },
-  {
-   "title": "72ാം വയസ്സിലും ഫിറ്റ്നസിൽ വിട്ടുവീഴ്ച്ചയില്ല, ജിമ്മിലെ വർക്കൗട്ട് അല്ല നൃത്തമാണ് രഹസ്യം- കമൽ ഹാസൻ",
-   "link": "https://www.mathrubhumi.com/health/news/kamal-haasan-fitness-secret-dance-routine-uu8l8bcj",
-   "snippet": "Kamal Haasan reveals his fitness secret at 72, emphasizing dance and traditional martial arts over gym workouts for maintaining health and vitality.",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2jthddzffreecqnja/0/kamal-haasan.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Health",
-   "published": "2026-12-28T15:30:41+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.758
-  },
-  {
-   "title": "‘ക്യൂബയിൽ അമേരിക്ക നടത്തിയത് നഗ്നമായ സാമ്രാജ്യത്വ ആക്രമണം’, അപലപിച്ച് പിണറായി വിജയൻ",
-   "link": "https://www.mathrubhumi.com/news/kerala/pinarayi-vijayan-condemns-us-military-action-cuba-bsy0shpk",
-   "snippet": "തിരുവനന്തപുരം: ക്യൂബയിലെ അമേരിക്കൻ സൈനിക നടപടിയെ രൂക്ഷമായ ഭാഷയിൽ വിമർശിച്ച് പ്രതിപക്ഷ നേതാവ് പിണറായി വിജയൻ. അമേരിക്കൻ ഭരണകൂടം നടത്തുന്നത് നഗ്നമായ...",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2jxatq4gxbvvt1bit/0/pinarayi-vijayan-cmrl-exaogic-case-jpg.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T15:25:41+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.738
-  },
-  {
-   "title": "ഇന്ത്യൻ സ്ഥാനപതിയെ വീട്ടുതടങ്കലിലാക്കണം, ഹൈക്കമ്മീഷൻ പൂട്ടി മുദ്രവെക്കണം; ബംഗ്ലാദേശിൽ ഇന്ത്യ വിരുദ്ധ സമരം ശക്തമാക്കി NCP",
-   "link": "https://www.mathrubhumi.com/news/world/bangladesh-anti-india-protests-ncp-demands-high-commission-closure-p6eol5ct",
-   "snippet": "NCP demands the closure of the Indian High Commission in bangladesh and house arrest of the High Commissioner amid anti-India protests. Read the full report.",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2jutkdoaid4bmsd1x/0/bangladesh-protest-jpg.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "World",
-   "published": "2026-12-28T15:24:01+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.732
-  },
-  {
-   "title": "'മൂഡ് പോകും'; പാകിസ്താൻ ആരാധകർ ഇപ്പോൾ ഇന്ത്യ-പാക് മത്സരങ്ങൾ കാണാറില്ലെന്ന് വസീം അക്രം",
-   "link": "https://www.mathrubhumi.com/sports/cricket/wasim-akram-pakistani-fans-lose-interest-india-pakistan-matches-rko3vynr",
-   "snippet": "Wasim Akram reveals why Pakistani fans have lost interest in India-Pakistan cricket matches. Read his full insights on PCB and BCCI. Watch now!",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2js1cp1m40zf2xbti/0/india-vs-pakistan-1-jpg.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Sports",
-   "published": "2026-12-28T15:16:45+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.703
-  },
-  {
-   "title": "91 വർഷം പഴക്കമുള്ള പാലത്തിന് സമാന്തരമായി പുതിയ ബോ സ്ട്രിങ് ആർച്ച് പാലം, നേര്യമംഗലം പാലം തുറന്നു",
-   "link": "https://www.mathrubhumi.com/travel/news/neriamangalam-new-bridge-trial-traffic-kochi-dhanushkodi-highway-kky3x4rr",
-   "snippet": "നേര്യമംഗലം പുതിയ പാലം വാഹന ഗതാഗതത്തിനായി തുറന്നു | New Neriamangalam Bridge Opens for Trial Traffic on Kochi-Dhanushkodi Highway",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2jm19mjlkx24p0z9p/0/neriamangalam-bow-arch-bridge-1-jpg.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T15:10:35+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.679
+   "hot": 4.549
   },
   {
    "title": "'മധ്യപ്രദേശ് പൊലീസ് മർദിച്ചു'; കുംഭമേള വൈറൽ താരം ഹൈക്കോടതിയിൽ",
@@ -795,31 +778,7 @@
    "published": "2026-12-28T15:08:36+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 5.672
-  },
-  {
-   "title": "വെയ്റ്റർമാരുടെ ശരീരത്തിൽ ക്യാമറകൾ! മനുഷ്യർക്ക് പണി പോകുമോ? ബെംഗളൂരുവിലെ ഹോട്ടൽ വീഡിയോ വൈറൽ",
-   "link": "https://www.mathrubhumi.com/technology/news/bengaluru-waiters-wearing-5-cameras-to-train-ai-robots-viral-video-wc9fyn35",
-   "snippet": "ബെംഗളൂരുവിലെ ഹോട്ടലിൽ വെയ്റ്റർമാർ ശരീരത്തിൽ അഞ്ച് ക്യാമറകൾ ഘടിപ്പിച്ച് ജോലി ചെയ്യുന്ന വീഡിയോ ചർച്ചയാകുന്നു. എഐ റോബോട്ടുകളെ പരിശീലിപ്പിക്കാനാണോ ഈ നീക്കം? വിശദാംശങ്ങൾ.",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2j4xq9g58pgemuf5y/0/bengaluru-waiters-wearing-cameras-for-ai-robot-training.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Tech",
-   "published": "2026-12-28T14:57:19+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.628
-  },
-  {
-   "title": "സ്റ്റീവ് സ്മിത്ത് വിരമിക്കുന്നു? ഇന്ത്യൻ പര്യടനത്തിനുണ്ടാകില്ല, തീരുമാനം ന്യൂസീലൻഡ് പരമ്പരയ്ക്കു ശേഷം",
-   "link": "https://www.mathrubhumi.com/sports/cricket/steve-smith-retirement-test-cricket-australia-m60vf7qk",
-   "snippet": "Australia batsman Steve Smith may retire from Test cricket after the New Zealand series, missing the 2027 India tour. Read full details now.",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2jetu56wy4cmcs8ox/0/steve-smith-lords-record.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Sports",
-   "published": "2026-12-28T14:56:58+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.627
+   "hot": 4.46
   },
   {
    "title": "സ്കൂൾ കായികമേളയ്ക്കിടെ രക്ഷിതാക്കൾ തമ്മിൽ കൂട്ടത്തല്ല്; പശ്ചാത്തല സംഗീതത്തിനൊത്ത് ഇടിയും തൊഴിയും",
@@ -831,7 +790,7 @@
    "published": "2026-12-28T14:36:43+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 5.551
+   "hot": 4.394
   },
   {
    "title": "ജോ​ഗിങ്ങിനിറങ്ങിയ യുവതിയെ ബൈക്കിലെത്തി ആക്രമിച്ചു, 25കാരൻ പിടിയിൽ, ദൃശ്യങ്ങൾ പ്രചരിച്ചതോടെ നടപടി",
@@ -843,43 +802,7 @@
    "published": "2026-12-28T14:34:42+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 5.544
-  },
-  {
-   "title": "പാലക്കാട്- കോഴിക്കോട് ഗ്രീൻഫീൽഡ് ഹൈവേ; അനുമതി ഉടനെന്ന് കേന്ദ്രമന്ത്രി നിതിൻ ഗഡ്കരി ഉറപ്പ് നൽകിയെന്ന് വികെ ശ്രീകണ്ഠൻ എംപി",
-   "link": "https://www.asianetnews.com/kerala-news/palakkad-kozhikode-greenfield-highway-mp-vk-sreekandan-says-union-minister-nitin-gadkari-assured-approval-granted-soon-articleshow-ihw2ri9",
-   "snippet": "പാലക്കാട്-കോഴിക്കോട് ഗ്രീൻഫീൽഡ് ഹൈവേ പദ്ധതിക്ക് അന്തിമ അനുമതി ഉടൻ ലഭ്യമാകുമെന്ന് കേന്ദ്രമന്ത്രി നിതിൻ ഗഡ്കരി അറിയിച്ചതായി വി കെ ശ്രീകണ്ഠൻ എംപി. പദ്ധതിയുടെ ഫയൽ നിലവിൽ ധനമന്ത്രാലയത്തിന്റെ പരിഗണനയിലാണ്. 90 ശതമാനം സ്ഥലം…",
-   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01maygq4p7dand6rw90p275wk2,imgname-fotojet---2026-12-28t195552.144-1798467982023.jpg",
-   "source": "Asianet News",
-   "category": "Kerala",
-   "published": "2026-12-28T14:33:02+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.538
-  },
-  {
-   "title": "ഇറയാംകോട് തിരുകുടുംബ ദേവാലയ തിരുനാളിന് കൊടിയേറി",
-   "link": "https://www.mathrubhumi.com/thiruvananthapuram/news/irayamcode-holy-family-church-festival-flag-hoisting-localweqhvx7r",
-   "snippet": "The annual feast of the Holy Family Church at Irayamcode near Aruvikkara commenced with a solemn flag hoisting ceremony.",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2iw27fk2bs9q6obr6/0/29velnd3_.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T14:30:55+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.53
-  },
-  {
-   "title": "ആദിവാസികളെ 'വനവാസി'കളെന്ന് വിളിച്ചത് BJP, അവരുടെ ഭൂമിയും പ്രകൃതി വിഭവങ്ങളും തട്ടിയെടുക്കാൻ ശ്രമിക്കുന്നു -ലോക്‌സഭയിൽ രാഹുൽ ഗാന്ധി",
-   "link": "https://www.mathrubhumi.com/news/india/rahul-gandhi-bjp-adivasi-vanvasi-tribal-rights-gkn8qz8h",
-   "snippet": "Rahul Gandhi accused BJP in Lok Sabha of calling tribals 'Vanvasis' to deny rights and seize land, citing Chhattisgarh mining concerns.",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2i810msxst2lhcrrw/0/rahul-gandhi-lok-sabha-jpg.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "India",
-   "published": "2026-12-28T14:23:11+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.502
+   "hot": 4.39
   },
   {
    "title": "ഹ്യുണ്ടായി ബയോൺ സിഎൻജി: പുതിയ മാറ്റങ്ങൾ എന്തൊക്കെ?",
@@ -891,7 +814,7 @@
    "published": "2026-12-28T14:11:47+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 5.461
+   "hot": 4.345
   },
   {
    "title": "എംആർ അജിത് കുമാറിൻ്റെ നിയമനം; കോൺഗ്രസ് പരിപാടിയിൽ പ്രതിഷേധം, എഡി തോമസിന് ഐക്യദാർഢ്യം പ്രഖ്യാപിച്ച് പ്രവർത്തകർ",
@@ -903,91 +826,7 @@
    "published": "2026-12-28T14:10:05+00:00",
    "coverage": 1,
    "also": [],
-   "hot": 5.455
-  },
-  {
-   "title": "'ഒരു കൊച്ച് ക്രിസ്മസ് വണ്ടർലാൻഡ് തന്നെ ഉണ്ടാക്കി, ഇത് ‍ഞങ്ങളുടെ കൊച്ചുലോകം'; കുറിപ്പുമായി റിമി ടോമി",
-   "link": "https://www.asianetnews.com/entertainment/miniscreen/rimi-tomy-about-her-first-christmas-after-marriage-articleshow-fn9y53i",
-   "snippet": "വിവാഹശേഷമുള്ള ആദ്യത്തെ ക്രിസ്മസ് ആഘോഷത്തെക്കുറിച്ച് ഹൃദയസ്പർശിയായ കുറിപ്പ് പങ്കുവെച്ച് ഗായിക റിമി ടോമി.",
-   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01mayegc71zxbcykqr6zyqjwkw,imgname-fotojet--2--1798465663179.jpg",
-   "source": "Asianet News",
-   "category": "Cinema",
-   "published": "2026-12-28T14:00:41+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.422
-  },
-  {
-   "title": "ഫൗസി മുതൽ സ്പിരിറ്റ് വരെ; തിയേറ്റർ കത്തിക്കാൻ വരുന്നത് പ്രഭാസിന്‍റെ ആറ് വമ്പൻ ചിത്രങ്ങൾ",
-   "link": "https://www.asianetnews.com/entertainment-news/from-fauzi-to-spirit-prabhas-lines-up-six-tentpoles-to-dominate-theaters-articleshow-lrs2270",
-   "snippet": "പാൻ ഇന്ത്യൻ താരം പ്രഭാസ് വരും വർഷങ്ങളിൽ തിയേറ്ററുകളിലെത്തിക്കാൻ ഒരുങ്ങുന്നത് ആറ് വമ്പൻ പ്രോജക്റ്റുകൾ.",
-   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01mayf53rn6nh4bpmnm8wppdhb,imgname-prabhas-1798466342677.jpg",
-   "source": "Asianet News",
-   "category": "Cinema",
-   "published": "2026-12-28T13:59:10+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.417
-  },
-  {
-   "title": "ഇന്ത്യൻ പര്യടനത്തിന് മുൻപ് നിർണായക പ്രഖ്യാപനത്തിനൊരുങ്ങി സ്റ്റീവ് സ്മിത്ത്; ടെസ്റ്റില്‍ നിന്ന് വിരമിച്ചേക്കുമെന്ന് സൂചന",
-   "link": "https://www.asianetnews.com/cricket-sports/steve-smith-sparks-retirement-speculation-ahead-of-india-tour-articleshow-lqhdut3",
-   "snippet": "ന്യൂസിലൻഡിനെതിരായ പരമ്പരയ്ക്ക് പിന്നാലെ സ്റ്റീവ് സ്മിത്ത് ടെസ്റ്റ് ക്രിക്കറ്റിൽ നിന്ന് വിരമിച്ചേക്കുമെന്ന് ഓസ്‌ട്രേലിയൻ മാധ്യമങ്ങൾ. ഇന്ത്യക്കെതിരായ ബോർഡർ-ഗവാസ്കർ ട്രോഫിക്ക് മുൻപായി സിഡ്‌നി ടെസ്റ്റോടെ സ്മിത്ത്…",
-   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01kzx6ygcav17ysgk5qfn9wvyw,imgname-steve-smith-1786613023111.jpg",
-   "source": "Asianet News",
-   "category": "Sports",
-   "published": "2026-12-28T13:51:23+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.39
-  },
-  {
-   "title": "വെല്ലുവിളികളെ നേരിടാൻ പ്രായോഗിക അനുഭവം അനിവാര്യം - ഡോ. വിജു ജേക്കബ്; കൊച്ചി ജെയിൻ സർവകലാശാലയിൽ ബിരുദദാന ചടങ്ങ് നടന്നു",
-   "link": "https://www.mathrubhumi.com/education/news/jain-university-kochi-2026-convocation-svkbn42i",
-   "snippet": "കൊച്ചി: ജീവിതത്തിലെ ഓരോ നിമിഷവും പുതിയ പാഠങ്ങളാണെന്നും വെല്ലുവിളികളെ അതിജീവിക്കാൻ പ്രായോഗിക അനുഭവജ്ഞാനം അനിവാര്യമാണെന്നും സിന്തൈറ്റ് ഇൻഡസ്ട്രീസ്...",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w2kud84v22p1ih5k37/0/image-4-jpg.webp?f=16:9&w=900&q=0.8",
-   "source": "Mathrubhumi",
-   "category": "Kerala",
-   "published": "2026-12-28T13:50:57+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.388
-  },
-  {
-   "title": "ആദിവാസികളുടെ ഭൂമി മോദി അദാനിക്ക് വിറ്റെന്ന് രാഹുൽ; വനവാസികളെന്ന പരാമർശത്തിൽ ബഹളം, ലോക്സഭയിൽ നാടകീയ രം​ഗങ്ങൾ",
-   "link": "https://www.asianetnews.com/india-news/lok-sabha-over-rahul-gandhis-allegation-prime-minister-narendra-modi-sold-tribal-land-to-adani-articleshow-hsr66xq",
-   "snippet": "ആദിവാസികളുടെ ഭൂമി പ്രധാനമന്ത്രി നരേന്ദ്ര മോദി അദാനിക്ക് നൽകിയെന്ന രാഹുൽ ഗാന്ധിയുടെ ആരോപണം ലോക്സഭയിൽ വൻ ബഹളത്തിന് വഴിവെച്ചു. ആദിവാസി എംപിമാരെ വനവാസികളെന്ന് വിളിച്ചതിലും മോദി-അദാനി കൂട്ടുകെട്ടിനെ വിമർശിച്ചതിലും ഭരണപക്ഷം…",
-   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01mayda1jq48mpe4ybwrjagqyr,imgname-fotojet---2026-12-28t185623.649-1798464407127.jpg",
-   "source": "Asianet News",
-   "category": "India",
-   "published": "2026-12-28T13:26:55+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.307
-  },
-  {
-   "title": "ക്യൂബയ്ക്കെതിരായ ആക്രമണം: ട്രംപിൻ്റെ അവകാശവാദം സാമാന്യയുക്തിക്ക് നിരക്കാത്തതെന്ന് എം എ ബേബി",
-   "link": "https://www.asianetnews.com/india-news/cpim-general-secretary-m-a-baby-condemns-us-attack-on-cuba-articleshow-ygweaoa",
-   "snippet": "ക്യൂബയ്ക്കെതിരായ അമേരിക്കൻ ആക്രമണത്തെ അപലപിച്ച് സിപിഎം ജനറൽ സെക്രട്ടറി എം എ ബേബി. ഇന്ത്യ ക്യൂബയോട് ഐക്യദാർഢ്യം പ്രഖ്യാപിക്കണമെന്നും എം എ ബേബി ആവശ്യപ്പെട്ടു.",
-   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01mayb75yxng1vb57ttaemf1fs,imgname--m-a-baby-on-cuba-attack-1798462216157.jpg",
-   "source": "Asianet News",
-   "category": "India",
-   "published": "2026-12-28T12:51:36+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 5.192
-  },
-  {
-   "title": "കെ ജയകുമാറിന് വിട നൽകാനൊരുങ്ങി കേരളം; അന്ത്യാഞ്ജലി അർപ്പിച്ച് പ്രമുഖർ, സംസ്കാരം ഔദ്യോ​ഗിക ബഹുമതികളോടെ, പൊതുദർശനം തുടരുന്നു",
-   "link": "https://www.asianetnews.com/kerala-news/devaswam-president-k-jayakumar-public-viewing-continues-articleshow-3ckk6u3",
-   "snippet": "തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് പ്രസിഡന്റും മുൻ ചീഫ് സെക്രട്ടറിയുമായ കെ ജയകുമാറിന് ഔദ്യോഗിക ബഹുമതികളോടെ വിട നൽകാനൊരുങ്ങി കേരളം.",
-   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01may6zrz2x1b60qtf1e58whe7,imgname-fotojet---2026-12-28t170544.356-1798457779170.jpg",
-   "source": "Asianet News",
-   "category": "Kerala",
-   "published": "2026-12-28T11:39:25+00:00",
-   "coverage": 1,
-   "also": [],
-   "hot": 4.975
+   "hot": 4.342
   }
  ]
 }
